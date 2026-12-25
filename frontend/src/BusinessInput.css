@@ -1,0 +1,75 @@
+
+.business-input-page {
+  padding: 10px;
+}
+
+.page-heading {
+  margin-bottom: 25px;
+}
+
+.page-heading h1 {
+  font-size: 28px;
+  color: #1e293b;
+}
+
+.page-heading p {
+  color: #64748b;
+  margin-top: 8px;
+}
+
+.business-form {
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  max-width: 750px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.05);
+}
+
+.business-form h2 {
+  margin-bottom: 25px;
+  color: #174b88;
+}
+
+.business-form label {
+  display: block;
+  margin: 18px 0 8px;
+  font-weight: 600;
+  color: #334155;
+}
+
+.business-form input,
+.business-form select,
+.business-form textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 7px;
+  font-size: 15px;
+  font-family: inherit;
+}
+
+.business-form textarea {
+  min-height: 85px;
+  resize: vertical;
+}
+
+.business-form button {
+  margin-top: 25px;
+  background: #2563a6;
+  color: white;
+  border: none;
+  padding: 13px 22px;
+  border-radius: 7px;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.business-form button:hover {
+  background: #174b88;
+}
+
+.success-message {
+  margin-top: 18px;
+  color: #16803c;
+  font-weight: 600;
+}

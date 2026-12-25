@@ -1,0 +1,83 @@
+import {
+  ClipboardList,
+  Compass,
+  FileSpreadsheet,
+  LayoutDashboard,
+  MapPin,
+  MessageSquareText,
+  Settings,
+  ShieldAlert,
+  Sparkles,
+  Store,
+} from 'lucide-react'
+
+export const NAV_ITEMS = [
+  {
+    id: 'dashboard',
+    label: 'Overview',
+    icon: LayoutDashboard,
+    section: 'core',
+  },
+  {
+    id: 'business-input',
+    label: 'Start Business Analysis',
+    icon: ClipboardList,
+    section: 'core',
+    live: true,
+  },
+  {
+    id: 'competitors',
+    label: 'Market & Competitor Insights',
+    icon: Store,
+    section: 'core',
+    live: true,
+  },
+  {
+    id: 'locations',
+    label: 'Smart Location Finder',
+    icon: MapPin,
+    section: 'core',
+    live: true,
+  },
+  {
+    id: 'reviews',
+    label: 'Customer Insights',
+    icon: MessageSquareText,
+    section: 'upcoming',
+    comingSoon: true,
+  },
+  {
+    id: 'market-gap',
+    label: 'Market Opportunities',
+    icon: Compass,
+    section: 'upcoming',
+    comingSoon: true,
+  },
+  {
+    id: 'financial',
+    label: 'Financial Planner',
+    icon: FileSpreadsheet,
+    section: 'upcoming',
+    comingSoon: true,
+  },
+  {
+    id: 'risk',
+    label: 'Business Risk Analysis',
+    icon: ShieldAlert,
+    section: 'upcoming',
+    comingSoon: true,
+  },
+  {
+    id: 'recommendations',
+    label: 'AI Business Recommendations',
+    icon: Sparkles,
+    section: 'upcoming',
+    comingSoon: true,
+  },
+  {
+    id: 'settings',
+    label: 'Settings',
+    icon: Settings,
+    section: 'system',
+  },
+]

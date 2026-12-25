@@ -1,0 +1,78 @@
+.chart-card {
+  display: flex;
+  flex-direction: column;
+}
+
+.bar-chart-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.bar-row {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.bar-row-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 10px;
+  font-size: 13px;
+}
+
+.bar-label {
+  font-weight: 500;
+  color: var(--text-secondary);
+}
+
+.bar-value {
+  font-weight: 700;
+  color: var(--text-primary);
+  font-variant-numeric: tabular-nums;
+}
+
+.bar-track {
+  height: 10px;
+  background: #f1f5f9;
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.bar-fill {
+  height: 100%;
+  border-radius: 999px;
+  transition: width 0.3s ease;
+}
+
+.bar-fill-blue {
+  background: var(--blue-600);
+}
+
+.bar-fill-teal {
+  background: var(--teal-600);
+}
+
+.bar-fill-emerald {
+  background: var(--emerald-600);
+}
+
+.bar-fill-amber {
+  background: var(--amber-600);
+}
+
+.bar-fill-rose {
+  background: var(--rose-600);
+}
+
+.chart-empty {
+  padding: 24px 12px;
+  text-align: center;
+  font-size: 13px;
+  color: var(--text-muted);
+  background: var(--bg-subtle);
+  border: 1px dashed var(--border-strong);
+  border-radius: var(--radius-sm);
+}
